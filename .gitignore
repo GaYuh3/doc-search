@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+
+# Ignore vector stores (large generated files)
+outputs/store/
+outputs/store_real/
+
+# Optional: ignore all outputs except evaluation
+# outputs/

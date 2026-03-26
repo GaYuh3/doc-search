@@ -1,0 +1,29 @@
+Database Management Systems: Relational and NoSQL
+
+A database management system (DBMS) is software that interacts with end users, applications,
+and the database itself to capture and analyze the data. A general-purpose DBMS allows the
+definition, creation, querying, update, and administration of databases.
+
+Relational Databases:
+Relational databases store data in tables with rows and columns. They use SQL (Structured Query
+Language) for data manipulation. Popular relational databases include PostgreSQL, MySQL,
+Oracle, and Microsoft SQL Server. ACID properties (Atomicity, Consistency, Isolation,
+Durability) ensure reliable transaction processing.
+
+NoSQL Databases:
+NoSQL databases provide a mechanism for storage and retrieval of data that is modeled in means
+other than the tabular relations used in relational databases. Types include:
+- Document stores (MongoDB, CouchDB): store data as JSON-like documents
+- Key-value stores (Redis, DynamoDB): simple key-value pairs for fast lookups
+- Column-family stores (Cassandra, HBase): optimized for queries over large datasets
+- Graph databases (Neo4j): store data as nodes and edges for relationship-heavy data
+
+Vector Databases:
+Vector databases are specialized databases designed to store and query vector embeddings
+efficiently. Examples include Pinecone, Weaviate, Chroma, and FAISS. They enable semantic
+search, recommendation systems, and similarity-based retrieval at scale.
+
+Database Indexing:
+Indexes improve the speed of data retrieval operations. B-tree indexes are the most common
+type. Hash indexes are useful for equality searches. Full-text indexes enable efficient
+text search across large document collections.
